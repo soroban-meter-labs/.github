@@ -11,7 +11,7 @@ Measure what each Soroban contract call costs (CPU, memory, ledger I/O, fees) an
 - **Why:** Soroban has hard resource limits and fees follow resource use, so a small refactor can quietly break a call.
 - **What you get:** a `meter` CLI, a Soroban RPC client, report renderers (text and Markdown) and a GitHub Action.
 - **Try it:** follow the [testnet tutorial](https://github.com/soroban-meter-labs/soroban-meter/blob/main/docs/tutorial-testnet.md) or the [payout example](https://github.com/soroban-meter-labs/soroban-meter/blob/main/examples/payout/README.md).
-- **Status:** early, with no release yet. See the [roadmap](https://github.com/soroban-meter-labs/soroban-meter/blob/main/ROADMAP.md).
+- **Status:** early version, [v0.1.0](https://github.com/soroban-meter-labs/soroban-meter/releases/tag/v0.1.0), tested on testnet. See the [roadmap](https://github.com/soroban-meter-labs/soroban-meter/blob/main/ROADMAP.md).
 - **Easy to start:** Node 22, no runtime dependencies, tests run offline in seconds.
 
 | Module | What it does |
