@@ -6,10 +6,12 @@ Developer tooling for [Stellar](https://stellar.org) smart contracts. We build t
 
 ### [soroban-meter](https://github.com/soroban-meter-labs/soroban-meter)
 
-Measure what each Soroban contract call costs (CPU, memory, ledger I/O, fees) and fail CI when a change makes it more expensive.
+Measure what each Soroban contract call costs (CPU, memory, ledger I/O, fees) and fail CI when a change makes it more expensive. It can also search for the largest input a call can take before the network rejects it (experimental).
 
 - **Why:** Soroban has hard resource limits and fees follow resource use, so a small refactor can quietly break a call.
 - **What you get:** a `meter` CLI, a Soroban RPC client, report renderers (text and Markdown) and a GitHub Action.
+- **Try it:** follow the [testnet tutorial](https://github.com/soroban-meter-labs/soroban-meter/blob/main/docs/tutorial-testnet.md) or the [payout example](https://github.com/soroban-meter-labs/soroban-meter/blob/main/examples/payout/README.md).
+- **Status:** early, with no release yet. See the [roadmap](https://github.com/soroban-meter-labs/soroban-meter/blob/main/ROADMAP.md).
 - **Easy to start:** Node 22, no runtime dependencies, tests run offline in seconds.
 
 | Module | What it does |
@@ -29,7 +31,7 @@ New contributors are welcome.
 3. Comment to claim it, and wait to be assigned.
 4. Open one PR per issue with `Closes #N`.
 
-Every issue has a clear problem, the change to make, and acceptance criteria a reviewer can check.
+Every issue lists its requirements, the files likely to change, how to test it and a suggested timeframe.
 
 ## Talk to us
 
